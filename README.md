@@ -228,40 +228,49 @@ build/app/outputs/flutter-apk/app-release.apk
 ## Screenshots
 
 ### Login Screen
-
-![Login Screen](screenshots/login_Screen.png)
+<p align="center">
+  <img src="screenshots/login_Screen.png" width="280">
+</p>
 
 ### Home Screen
-
-![Home Screen](screenshots/home_screen.png)
+<p align="center">
+  <img src="screenshots/home_screen.png" width="280">
+</p>
 
 ### Creator List
-
-![Creator List](screenshots/creator_listing.png)
+<p align="center">
+  <img src="screenshots/creator_listing.png" width="280">
+</p>
 
 ### Creator Details
-
-![Creator Details](screenshots/creator_details.png)
+<p align="center">
+  <img src="screenshots/creator_details.png" width="280">
+</p>
 
 ### Creator Booking
-
-![Booking Flow](screenshots/book_creator.png)
+<p align="center">
+  <img src="screenshots/book_creator.png" width="280">
+</p>
 
 ### Project Summary
-
-![Booking Flow](screenshots/project_summary.png)
+<p align="center">
+  <img src="screenshots/project_summary.png" width="280">
+</p>
 
 ### Project Timeline
-
-![Timeline](screenshots/project_timeline.png)
+<p align="center">
+  <img src="screenshots/project_timeline.png" width="280">
+</p>
 
 ### My Projects
+<p align="center">
+  <img src="screenshots/my_projects.png" width="280">
+</p>
 
-![Booking Flow](screenshots/my_projects.png)
-
-### Architecture
-
-![Booking Flow](screenshots/creatorflow_architecture.png)
+### Architecture Diagram
+<p align="center">
+  <img src="screenshots/creatorflow_architecture.png" width="700">
+</p>
 
 ---
 
