@@ -259,6 +259,10 @@ build/app/outputs/flutter-apk/app-release.apk
 
 ![Booking Flow](screenshots/my_projects.png)
 
+### Architecture
+
+![Booking Flow](screenshots/creatorflow_architecture.png)
+
 ---
 
 ## Future Improvements
