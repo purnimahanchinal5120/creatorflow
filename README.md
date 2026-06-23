@@ -227,49 +227,24 @@ build/app/outputs/flutter-apk/app-release.apk
 
 ## Screenshots
 
-### Login Screen
 <p align="center">
-  <img src="screenshots/login_Screen.png" width="280">
+  <img src="screenshots/login_Screen.png" width="180">
+  <img src="screenshots/home_screen.png" width="180">
+  <img src="screenshots/creator_listing.png" width="180">
+  <img src="screenshots/creator_details.png" width="180">
 </p>
 
-### Home Screen
 <p align="center">
-  <img src="screenshots/home_screen.png" width="280">
+  <img src="screenshots/book_creator.png" width="180">
+  <img src="screenshots/project_summary.png" width="180">
+  <img src="screenshots/project_timeline.png" width="180">
+  <img src="screenshots/my_projects.png" width="180">
 </p>
 
-### Creator List
-<p align="center">
-  <img src="screenshots/creator_listing.png" width="280">
-</p>
+## Architecture Diagram
 
-### Creator Details
 <p align="center">
-  <img src="screenshots/creator_details.png" width="280">
-</p>
-
-### Creator Booking
-<p align="center">
-  <img src="screenshots/book_creator.png" width="280">
-</p>
-
-### Project Summary
-<p align="center">
-  <img src="screenshots/project_summary.png" width="280">
-</p>
-
-### Project Timeline
-<p align="center">
-  <img src="screenshots/project_timeline.png" width="280">
-</p>
-
-### My Projects
-<p align="center">
-  <img src="screenshots/my_projects.png" width="280">
-</p>
-
-### Architecture Diagram
-<p align="center">
-  <img src="screenshots/creatorflow_architecture.png" width="700">
+  <img src="screenshots/creatorflow_architecture.png" width="800">
 </p>
 
 ---
